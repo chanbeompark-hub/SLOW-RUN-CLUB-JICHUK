@@ -3,7 +3,7 @@ export function RouteJourney({ route, steps }) {
     <section className="route-section reveal-section" id="route">
       <div className="route-section__intro">
         <div>
-          <p className="section-index section-index--light">02 — OUR ROUTE</p>
+          <p className="section-index section-index--light">03 — OUR ROUTE</p>
           <h2>지축에서 삼송 방향,<br /><span>창릉천 약 3km.</span></h2>
         </div>
         <dl className="route-facts">

@@ -3,6 +3,7 @@ import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { ClubOrigin } from './components/ClubOrigin'
 import { SlowJogging } from './components/SlowJogging'
+import { RunningTogether } from './components/RunningTogether'
 import { RouteJourney } from './components/RouteJourney'
 import { FirstSession } from './components/FirstSession'
 import { FloatingApply } from './components/FloatingApply'
@@ -17,6 +18,7 @@ export default function App() {
         <Hero config={siteConfig} />
         <ClubOrigin />
         <SlowJogging principles={siteConfig.principles} />
+        <RunningTogether />
         <RouteJourney route={siteConfig.route} steps={siteConfig.steps} />
         <FirstSession config={siteConfig} />
       </main>

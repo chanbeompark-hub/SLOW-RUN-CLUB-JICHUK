@@ -4,7 +4,7 @@ export function FirstSession({ config }) {
   return (
     <section className="session-section reveal-section" id="session">
       <div className="session-section__headline">
-        <p className="section-index">03 — FIRST SESSION</p>
+        <p className="section-index">04 — FIRST SESSION</p>
         <h2>첫 3km,<br />같이 갈까요?</h2>
         <p>첫 세션 참가자를 미리 모집합니다. 신청서에 연락처를 남겨주시면 날짜와 시간을 문자로 개별 안내드립니다.</p>
       </div>

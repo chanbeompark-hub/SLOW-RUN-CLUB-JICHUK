@@ -61,4 +61,34 @@ describe('slow jogging landing page', () => {
       }),
     ).toBeInTheDocument()
   })
+
+  it('shows four real running moments as compact participation proof', () => {
+    render(<App />)
+
+    const gallery = screen.getByRole('region', { name: '함께 달리는 순간' })
+    const runningPhotos = gallery.querySelectorAll('img')
+
+    expect(runningPhotos).toHaveLength(4)
+    expect(new Set([...runningPhotos].map((photo) => photo.getAttribute('src'))).size).toBe(4)
+    expect(
+      screen.getByRole('heading', {
+        level: 2,
+        name: '함께 달리면, 천천히도 멀리 갑니다.',
+      }),
+    ).toBeInTheDocument()
+    for (const photo of runningPhotos) {
+      expect(photo).toHaveAccessibleName()
+      expect(photo).toHaveAttribute('loading', 'lazy')
+    }
+  })
+
+  it('keeps the four main story sections in a unique reading order', () => {
+    render(<App />)
+
+    const sectionNumbers = [...document.querySelectorAll('.section-index')].map(
+      (label) => label.textContent.trim().slice(0, 2),
+    )
+
+    expect(sectionNumbers).toEqual(['01', '02', '03', '04'])
+  })
 })
